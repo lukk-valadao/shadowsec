@@ -1,15 +1,8 @@
-const { createShadowSec, mergePolicy } = require('./config/createShadowSec');
-const { createJwtAuth } = require('./auth/jwt');
-const { createValidator, formatIssues } = require('./validation/validator');
-const { Aes256Gcm } = require('./encryption/aes256gcm');
-const { AuditLogger } = require('./audit/auditLogger');
+const core = require('../src/core');
+const { createShadowSec, mergePolicy } = require('../src/runtime/bootstrap/createShadowSec');
 
 module.exports = {
   createShadowSec,
   mergePolicy,
-  createJwtAuth,
-  createValidator,
-  formatIssues,
-  Aes256Gcm,
-  AuditLogger,
+  ...core,
 };

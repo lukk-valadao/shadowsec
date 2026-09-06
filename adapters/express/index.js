@@ -1,1 +1,1 @@
-module.exports = require('../../integrations/express');
+module.exports = require('../../src/adapters/express');

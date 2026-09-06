@@ -1,5 +1,5 @@
-const { Aes256Gcm } = require('../core/encryption/aes256gcm');
-const { SessionEncryption } = require('./sessionEncryption');
+const { Aes256Gcm } = require('../src/core/encryption/aes256gcm');
+const { SessionEncryption } = require('../legacy/sessionEncryptionLegacy');
 
 module.exports = {
   Aes256Gcm,

@@ -1,5 +1,1 @@
-const validator = require('../core/validation/validator');
-
-module.exports = {
-  ...validator,
-};
+module.exports = require('../core/validation/validator');

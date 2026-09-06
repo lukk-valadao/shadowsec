@@ -1,4 +1,4 @@
 module.exports = {
-  defaultPolicy: require('./default.json'),
-  strictPolicy: require('./strict.json'),
+  defaultPolicy: require('../src/core/policies/defaultPolicy.json'),
+  strictPolicy: require('../src/core/policies/strictPolicy.json'),
 };
